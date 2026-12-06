@@ -1,7 +1,14 @@
 # Dynamic pricing competition
 3 simulations per week: Monday, Wednesday and Saturday, at 1.30 
 
-## Week 8 24/11 - 1/12
+## Week 9 1/12 - 7/12
+Keggle christmas code competition
+Santa 2026 - the elf calculator
+
+This weeks question:
+How to estimate the competitor's price ?
+(not for the presentation on 8/12)
+## Week 8 24/11 - 30/11
 IMPORTANT:
 Ranking is more stable as all the competition have the same demand model
 so for the presentation we should not say that the algo improved because the ranking stabilised
